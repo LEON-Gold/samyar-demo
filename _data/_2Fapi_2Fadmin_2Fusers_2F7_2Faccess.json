@@ -1,0 +1,1 @@
+{"perms":["crm.use","crm.money"],"purchaseScope":"all","inherited":[{"perm":"org.view","from":"کارمند","scoped":false},{"perm":"purchase.create","from":"کارمند","scoped":false}]}
