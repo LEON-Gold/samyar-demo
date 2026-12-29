@@ -1,1 +1,1 @@
-{"perms":["crm.use","crm.all","crm.money","crm.follow","crm.sms","crm.manage"],"purchaseScope":"all","inherited":[{"perm":"org.view","from":"کارمند","scoped":false},{"perm":"purchase.create","from":"کارمند","scoped":false}]}
+{"perms":["crm.use","crm.all","crm.money","crm.follow","crm.sms","crm.manage"],"purchaseScope":"all","reach":{},"inherited":[{"perm":"org.view","from":"کارمند","scoped":false},{"perm":"purchase.create","from":"کارمند","scoped":false}]}
